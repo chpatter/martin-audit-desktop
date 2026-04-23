@@ -1,0 +1,4 @@
+{
+  "backendUrl": "http://localhost:3001/api",
+  "_comment": "Change backendUrl to your server address, e.g. https://audit.martinsupply.local/api"
+}
