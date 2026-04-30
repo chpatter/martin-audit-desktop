@@ -1,4 +1,4 @@
-# 🐉 Martin Audit System — Desktop Edition
+# ▶︎ Martin Audit System — Desktop Edition
 
 **Electron desktop app** for the Martin Audit System. Installs as a native Windows application with a proper installer, desktop shortcut, and uninstaller.
 

@@ -521,7 +521,7 @@ app.post('/api/sxe/*', async (req, res) => {
 // ─── Start ───
 app.listen(PORT, async () => {
   console.log('');
-  console.log('🐉 Martin Audit System — Backend v2.0');
+  console.log('Martin Audit System — Backend v2.0');
   console.log('─'.repeat(45));
   console.log(`   Port:     ${PORT}`);
   console.log(`   Tenant:   ${config.tenantId || '⚠ NOT SET'}`);
