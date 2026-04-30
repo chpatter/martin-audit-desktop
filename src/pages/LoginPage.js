@@ -87,7 +87,7 @@ export default function LoginPage({ onConnected }) {
       <div style={{ maxWidth: 440, width: '100%', padding: '0 20px' }}>
         {/* Header */}
         <div style={{ textAlign: 'center', marginBottom: 48 }}>
-          <div style={{ fontSize: 56, marginBottom: 12 }}>🐉</div>
+          <img src={`${process.env.PUBLIC_URL}/triangle.svg`} alt="Martin" style={{ width: 150, height: 150, flexShrink: 0 }} />
           <h1 style={{
             fontSize: 36, fontWeight: 800, color: theme.colors.accent, margin: 0,
             letterSpacing: '0.02em', fontFamily: theme.fonts.display,

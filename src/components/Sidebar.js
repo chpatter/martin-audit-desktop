@@ -40,7 +40,7 @@ export default function Sidebar({ activeModule, onModuleChange, collapsed, onTog
         }}
         onClick={onToggle}
       >
-        <img src="/triangle.svg" alt="Martin" style={{ width: 32, height: 32, flexShrink: 0 }} />
+        <img src={`${process.env.PUBLIC_URL}/triangle.svg`} alt="Martin" style={{ width: 32, height: 32, flexShrink: 0 }} />
         {!collapsed && (
           <div>
             <div

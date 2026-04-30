@@ -27,6 +27,7 @@
     "wait-on": "^7.2.0"
   },
   "build": {
+    "extends": null,
     "appId": "com.martinsupply.audit",
     "productName": "Martin Audit System",
     "copyright": "Copyright © 2026 Martin Supply",

@@ -43,6 +43,8 @@ function loadConfig() {
 
 const config = loadConfig();
 const BACKEND_URL = config.backendUrl || 'http://localhost:3001/api';
+// Frontend URL — derived from backend URL (same server, no /api)
+const SERVER_URL = config.serverUrl || BACKEND_URL.replace(/\/api\/?$/, '');
 
 // ─── Window ───
 
@@ -65,15 +67,15 @@ function createWindow() {
     autoHideMenuBar: true,
   });
 
-  // In production, load the built React app
-  // In dev, load from the dev server
+  // In dev, load from the React dev server
+  // In production, load from the hosted server (not local files)
   const isDev = !app.isPackaged;
 
   if (isDev) {
     mainWindow.loadURL('http://localhost:3000');
     mainWindow.webContents.openDevTools();
   } else {
-    mainWindow.loadFile(path.join(__dirname, '..', 'build', 'index.html'));
+    mainWindow.loadURL(SERVER_URL);
   }
 
   mainWindow.on('closed', () => {
